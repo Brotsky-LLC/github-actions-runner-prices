@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-28",
   "providers": [
     {
       "id": "github",
@@ -1734,6 +1734,44 @@
           "tier": "byoc",
           "sourceUrl": "https://www.warpbuild.com/pricing",
           "notes": "Bring your own cloud: WarpBuild fee only, plus your cloud compute bill."
+        },
+        {
+          "lastChecked": "2026-11-28",
+          "id": "linux-arm64-apple-silicon-6vcpu",
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 6,
+          "memoryGb": 14,
+          "usdPerMinute": 0.08,
+          "sourceUrl": "https://www.warpbuild.com/docs/ci/cloud-runners#linux-arm64-on-apple-silicon",
+          "labels": [
+            "warp-ubuntu-2604-arm64-6x-xfast"
+          ],
+          "notes": "Ubuntu 26.04 ARM64 on Apple M4 Pro or M5 Pro hardware."
+        },
+        {
+          "lastChecked": "2026-11-28",
+          "id": "linux-arm64-apple-silicon-12vcpu",
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 12,
+          "memoryGb": 28,
+          "usdPerMinute": 0.16,
+          "sourceUrl": "https://www.warpbuild.com/docs/ci/cloud-runners#linux-arm64-on-apple-silicon",
+          "labels": [
+            "warp-ubuntu-2604-arm64-12x-xfast"
+          ],
+          "notes": "Ubuntu 26.04 ARM64 on Apple M4 Pro or M5 Pro hardware."
+        },
+        {
+          "lastChecked": "2026-11-28",
+          "id": "byoc-windows",
+          "os": "windows",
+          "arch": "x64",
+          "usdPerMinute": 0.002,
+          "tier": "byoc",
+          "sourceUrl": "https://www.warpbuild.com/pricing",
+          "notes": "Windows x86-64 on AWS or Azure. WarpBuild fee only, plus your cloud compute bill."
         }
       ]
     }

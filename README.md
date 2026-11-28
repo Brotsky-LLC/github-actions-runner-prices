@@ -26,7 +26,7 @@ daily by an automated check that opens a pull request when anything changes.
 | [Namespace](https://namespace.so/pricing) | $0.003 | — | 16 |
 | [Ubicloud](https://ubicloud.com/docs/about/pricing) | $0.00125 | $0.00125 | 15 |
 | [RunsOn](https://runs-on.com/pricing/) | $0.0007 | — | 9 |
-| [WarpBuild](https://www.warpbuild.com/pricing) | $0.004 | $0.003 | 17 |
+| [WarpBuild](https://www.warpbuild.com/pricing) | $0.004 | $0.003 | 20 |
 
 BuildJet stopped offering GitHub Actions runners on [March 31, 2026](https://buildjet.com/for-github-actions/blog/we-are-shutting-down).
 Its ten rates are retained for historical lookups. Exclude providers with
@@ -34,7 +34,9 @@ Its ten rates are retained for historical lookups. Exclude providers with
 
 RunsOn runs in your own AWS account, so its prices are published spot
 examples plus a yearly license. Namespace lists overage rates in
-`usdPerMinute` and in-plan rates in `usdPerMinutePrepaid`.
+`usdPerMinute` and in-plan rates in `usdPerMinutePrepaid`. WarpBuild lists
+hosted Ubuntu ARM64 on Apple Silicon separately from standard ARM64 and macOS.
+Its BYOC rates cover the WarpBuild fee only, not your cloud compute bill.
 
 ## Install
 

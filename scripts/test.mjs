@@ -23,6 +23,24 @@ for (const api of [{ prices, findRunnerByLabel, getProvider, getRunner, usdPerMi
   assert.equal(api.usdPerMinute({ label: "BLACKSMITH-4VCPU-UBUNTU-2404" }), 0.008);
   assert.equal(api.usdPerMinute({ providerId: "github", sku: "linux_4_core_arm" }), 0.008);
   assert.equal(api.findRunnerByLabel("depot-ubuntu-24.04-arm-8").provider.id, "depot");
+  for (const [label, id, vcpu, memoryGb, rate] of [
+    ["warp-ubuntu-2604-arm64-6x-xfast", "linux-arm64-apple-silicon-6vcpu", 6, 14, 0.08],
+    ["warp-ubuntu-2604-arm64-12x-xfast", "linux-arm64-apple-silicon-12vcpu", 12, 28, 0.16],
+  ]) {
+    const match = api.findRunnerByLabel(label);
+    assert.equal(match.provider.id, "warpbuild");
+    assert.equal(match.runner.id, id);
+    assert.equal(match.runner.os, "linux");
+    assert.equal(match.runner.arch, "arm64");
+    assert.equal(match.runner.vcpu, vcpu);
+    assert.equal(match.runner.memoryGb, memoryGb);
+    assert.equal(api.usdPerMinute({ label }), rate);
+  }
+  const byocWindows = api.getRunner("warpbuild", "byoc-windows");
+  assert.equal(byocWindows.os, "windows");
+  assert.equal(byocWindows.arch, "x64");
+  assert.equal(byocWindows.tier, "byoc");
+  assert.equal(byocWindows.usdPerMinute, 0.002);
   assert.equal(api.usdPerMinute({ label: "no-such-runner" }), undefined);
 }
 console.log("All package tests passed.");

@@ -16,9 +16,17 @@ for (const api of [{ prices, findRunnerByLabel, getProvider, getRunner, usdPerMi
     ["windows-11-vs2026-arm", "actions_windows_arm", 0.01],
     ["macos-26", "actions_macos", 0.062],
     ["xcode-27", "actions_macos", 0.062],
+    ["macos-26-large", "macos_l", 0.077],
+    ["macos-26-xlarge", "macos_xl", 0.102],
+    ["xcode-27-xlarge", "macos_xl", 0.102],
   ]) {
     assert.equal(api.findRunnerByLabel(label).runner.sku, sku);
     assert.equal(api.usdPerMinute({ label }), rate);
+  }
+  for (const version of [13, 14]) {
+    for (const suffix of ["", "-large", "-xlarge"]) {
+      assert.equal(api.findRunnerByLabel(`macos-${version}${suffix}`), undefined);
+    }
   }
   assert.equal(api.usdPerMinute({ label: "BLACKSMITH-4VCPU-UBUNTU-2404" }), 0.008);
   assert.equal(api.usdPerMinute({ providerId: "github", sku: "linux_4_core_arm" }), 0.008);

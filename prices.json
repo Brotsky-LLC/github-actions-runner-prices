@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-04",
   "providers": [
     {
       "id": "github",
@@ -90,7 +90,7 @@
           ]
         },
         {
-          "lastChecked": "2026-11-27",
+          "lastChecked": "2026-12-04",
           "id": "actions_macos",
           "sku": "actions_macos",
           "os": "macos",
@@ -101,8 +101,6 @@
           "labels": [
             "macos-latest",
             "macos-15",
-            "macos-14",
-            "macos-13",
             "macos-26",
             "xcode-27"
           ],
@@ -359,7 +357,7 @@
           "sourceUrl": "https://docs.github.com/en/billing/reference/actions-runner-pricing"
         },
         {
-          "lastChecked": "2026-11-27",
+          "lastChecked": "2026-12-04",
           "id": "macos_l",
           "sku": "macos_l",
           "os": "macos",
@@ -370,12 +368,11 @@
           "labels": [
             "macos-latest-large",
             "macos-15-large",
-            "macos-14-large",
-            "macos-13-large"
+            "macos-26-large"
           ]
         },
         {
-          "lastChecked": "2026-11-27",
+          "lastChecked": "2026-12-04",
           "id": "macos_xl",
           "sku": "macos_xl",
           "os": "macos",
@@ -386,8 +383,8 @@
           "labels": [
             "macos-latest-xlarge",
             "macos-15-xlarge",
-            "macos-14-xlarge",
-            "macos-13-xlarge"
+            "macos-26-xlarge",
+            "xcode-27-xlarge"
           ],
           "notes": "5-core M2 Pro."
         },

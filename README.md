@@ -28,6 +28,8 @@ daily by an automated check that opens a pull request when anything changes.
 | [RunsOn](https://runs-on.com/pricing/) | $0.0007 | — | 9 |
 | [WarpBuild](https://www.warpbuild.com/pricing) | $0.004 | $0.003 | 20 |
 
+GitHub Actions retired [macOS 13](https://github.blog/changelog/2025-09-19-github-actions-macos-13-runner-image-is-closing-down/) on December 4, 2025 and [macOS 14](https://github.com/actions/runner-images/issues/15226) on November 2, 2026. The catalog lists current labels for those same priced runner sizes.
+
 BuildJet stopped offering GitHub Actions runners on [March 31, 2026](https://buildjet.com/for-github-actions/blog/we-are-shutting-down).
 Its ten rates are retained for historical lookups. Exclude providers with
 `retiredOn` when selecting a currently offered runner.

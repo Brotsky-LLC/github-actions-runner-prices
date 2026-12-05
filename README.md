@@ -1,24 +1,18 @@
 # GitHub Actions runner prices
 
-<p>
-  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> Proudly uses PRLane</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" alt="" height="24" align="absmiddle"> By Brotsky, LLC</a>
-</p>
+`@brotskyllc/github-actions-runner-prices` provides source-linked per-minute list prices for GitHub-hosted Actions runners and third-party runner providers. Read the JSON dataset directly or look up a price by a known runner label or provider SKU.
 
-Current per-minute list prices for GitHub Actions runners from GitHub and the
-main third-party runner providers, as one JSON file. Every price carries the
-URL it was read from and the date it was last checked.
-
-An automated check verifies prices daily and opens a pull request when anything changes.
-
-## Used by
+[npm package](https://www.npmjs.com/package/@brotskyllc/github-actions-runner-prices) · [License](./LICENSE)
 
 <p>
-  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> PRLane</a>
+  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" width="24" alt=""> Proudly built for PRLane</a>
+  ·
+  <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" width="24" height="24" alt=""> By Brotsky</a>, LLC
 </p>
 
-PRLane uses this dataset to estimate GitHub Actions costs on pull requests.
+Maintained by [Brotsky, LLC](https://github.com/Brotsky-LLC) for
+[PRLane.com](https://prlane.com). Prices are checked
+daily by an automated check that opens a pull request when anything changes.
 
 ## Providers
 
@@ -101,6 +95,12 @@ Prices change. If you spot one that is out of date, open a pull request that
 edits `prices.json`, updates `lastChecked` and `sourceUrl`, and passes
 `npm test`. New providers are welcome. See [REFRESH.md](REFRESH.md) for how
 the daily audit works.
+
+## Frequently asked questions
+
+### Can I use these prices to calculate a GitHub Actions bill?
+
+You can estimate runner usage costs from published per-minute rates. Your bill also depends on factors such as included minutes, discounts, and provider-specific terms.
 
 ## Releases
 

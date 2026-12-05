@@ -1,18 +1,24 @@
 # GitHub Actions runner prices
 
 <p>
-  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" width="24" alt=""> Proudly built for PRLane</a>
-  ·
-  <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" width="24" height="24" alt=""> By Brotsky</a>, LLC
+  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> Proudly uses PRLane</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.brotskydesigns.com/"><img src="https://www.brotskydesigns.com/apple-touch-icon.png" alt="" height="24" align="absmiddle"> By Brotsky, LLC</a>
 </p>
 
 Current per-minute list prices for GitHub Actions runners from GitHub and the
 main third-party runner providers, as one JSON file. Every price carries the
 URL it was read from and the date it was last checked.
 
-Maintained by [Brotsky, LLC](https://github.com/Brotsky-LLC) for
-[PRLane.com](https://prlane.com). Prices are checked
-daily by an automated check that opens a pull request when anything changes.
+An automated check verifies prices daily and opens a pull request when anything changes.
+
+## Used by
+
+<p>
+  <a href="https://www.prlane.com/"><img src="https://www.prlane.com/brand/prlane/prlane-symbol-dark.png" alt="" height="24" align="absmiddle"> PRLane</a>
+</p>
+
+PRLane uses this dataset to estimate GitHub Actions costs on pull requests.
 
 ## Providers
 

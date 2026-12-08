@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-08",
   "providers": [
     {
       "id": "github",
@@ -1769,6 +1769,78 @@
           "tier": "byoc",
           "sourceUrl": "https://www.warpbuild.com/pricing",
           "notes": "Windows x86-64 on AWS or Azure. WarpBuild fee only, plus your cloud compute bill."
+        },
+        {
+          "lastChecked": "2026-12-08",
+          "id": "linux-x64-xfast-4vcpu",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 4,
+          "memoryGb": 8,
+          "usdPerMinute": 0.006,
+          "tier": "xfast",
+          "sourceUrl": "https://www.warpbuild.com/docs/ci/cloud-runners#linux-x86-64-xfast",
+          "labels": [
+            "warp-ubuntu-latest-x64-2x-xfast",
+            "warp-ubuntu-2404-x64-2x-xfast",
+            "warp-ubuntu-2604-x64-2x-xfast",
+            "warp-ubuntu-2204-x64-2x-xfast"
+          ],
+          "notes": "WarpBuild bare-metal xfast hosted runner. Image labels share the same priced shape."
+        },
+        {
+          "lastChecked": "2026-12-08",
+          "id": "linux-x64-xfast-8vcpu",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 8,
+          "memoryGb": 16,
+          "usdPerMinute": 0.012,
+          "tier": "xfast",
+          "sourceUrl": "https://www.warpbuild.com/docs/ci/cloud-runners#linux-x86-64-xfast",
+          "labels": [
+            "warp-ubuntu-latest-x64-4x-xfast",
+            "warp-ubuntu-2404-x64-4x-xfast",
+            "warp-ubuntu-2604-x64-4x-xfast",
+            "warp-ubuntu-2204-x64-4x-xfast"
+          ],
+          "notes": "WarpBuild bare-metal xfast hosted runner. Image labels share the same priced shape."
+        },
+        {
+          "lastChecked": "2026-12-08",
+          "id": "linux-x64-xfast-16vcpu",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 16,
+          "memoryGb": 32,
+          "usdPerMinute": 0.024,
+          "tier": "xfast",
+          "sourceUrl": "https://www.warpbuild.com/docs/ci/cloud-runners#linux-x86-64-xfast",
+          "labels": [
+            "warp-ubuntu-latest-x64-8x-xfast",
+            "warp-ubuntu-2404-x64-8x-xfast",
+            "warp-ubuntu-2604-x64-8x-xfast",
+            "warp-ubuntu-2204-x64-8x-xfast"
+          ],
+          "notes": "WarpBuild bare-metal xfast hosted runner. Image labels share the same priced shape."
+        },
+        {
+          "lastChecked": "2026-12-08",
+          "id": "linux-x64-xfast-26vcpu",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 26,
+          "memoryGb": 64,
+          "usdPerMinute": 0.048,
+          "tier": "xfast",
+          "sourceUrl": "https://www.warpbuild.com/docs/ci/cloud-runners#linux-x86-64-xfast",
+          "labels": [
+            "warp-ubuntu-latest-x64-16x-xfast",
+            "warp-ubuntu-2404-x64-16x-xfast",
+            "warp-ubuntu-2604-x64-16x-xfast",
+            "warp-ubuntu-2204-x64-16x-xfast"
+          ],
+          "notes": "WarpBuild bare-metal xfast hosted runner. Image labels share the same priced shape."
         }
       ]
     }

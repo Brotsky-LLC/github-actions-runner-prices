@@ -44,6 +44,19 @@ for (const api of [{ prices, findRunnerByLabel, getProvider, getRunner, usdPerMi
     assert.equal(match.runner.memoryGb, memoryGb);
     assert.equal(api.usdPerMinute({ label }), rate);
   }
+  for (const [labelSize, vcpu, memoryGb, rate] of [
+    [2, 4, 8, 0.006], [4, 8, 16, 0.012], [8, 16, 32, 0.024], [16, 26, 64, 0.048],
+  ]) {
+    for (const image of ["latest", "2404", "2604", "2204"]) {
+      const label = ["warp-ubuntu", image, "x64", labelSize + "x", "xfast"].join("-");
+      const match = api.findRunnerByLabel(label, "warpbuild");
+      assert.equal(match.runner.id, "linux-x64-xfast-" + vcpu + "vcpu");
+      assert.equal(match.runner.vcpu, vcpu);
+      assert.equal(match.runner.memoryGb, memoryGb);
+      assert.equal(api.usdPerMinute({ label }), rate);
+    }
+  }
+  assert.equal(api.usdPerMinute({ providerId: "warpbuild", runnerId: "linux-x64-4vcpu" }), 0.008);
   const byocWindows = api.getRunner("warpbuild", "byoc-windows");
   assert.equal(byocWindows.os, "windows");
   assert.equal(byocWindows.arch, "x64");

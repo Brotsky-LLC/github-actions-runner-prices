@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-13",
   "providers": [
     {
       "id": "github",
@@ -1841,6 +1841,70 @@
             "warp-ubuntu-2204-x64-16x-xfast"
           ],
           "notes": "WarpBuild bare-metal xfast hosted runner. Image labels share the same priced shape."
+        }
+      ]
+    },
+    {
+      "id": "bead",
+      "name": "bead",
+      "website": "https://bead.run",
+      "pricingUrl": "https://bead.run/pricing",
+      "billing": {
+        "rounding": "Billed per second, with no minimum per job.",
+        "notes": "Runner time is $0.0015 per vCPU-minute, with RAM and disk included. Trial credit does not cover runners. Pull request jobs from forks of public repositories do not run on bead."
+      },
+      "runners": [
+        {
+          "lastChecked": "2026-12-13",
+          "id": "linux-x64-2vcpu",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 2,
+          "memoryGb": 4,
+          "usdPerMinute": 0.003,
+          "labels": [
+            "bead-small"
+          ],
+          "sourceUrl": "https://bead.run/pricing"
+        },
+        {
+          "lastChecked": "2026-12-13",
+          "id": "linux-x64-4vcpu",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 4,
+          "memoryGb": 8,
+          "usdPerMinute": 0.006,
+          "labels": [
+            "bead"
+          ],
+          "sourceUrl": "https://bead.run/pricing"
+        },
+        {
+          "lastChecked": "2026-12-13",
+          "id": "linux-x64-8vcpu",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 8,
+          "memoryGb": 16,
+          "usdPerMinute": 0.012,
+          "labels": [
+            "bead-large"
+          ],
+          "sourceUrl": "https://bead.run/pricing"
+        },
+        {
+          "lastChecked": "2026-12-13",
+          "id": "linux-x64-16vcpu",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 16,
+          "memoryGb": 32,
+          "usdPerMinute": 0.024,
+          "labels": [
+            "bead-xlarge"
+          ],
+          "sourceUrl": "https://bead.run/pricing"
         }
       ]
     }

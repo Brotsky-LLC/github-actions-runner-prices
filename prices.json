@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-16",
   "providers": [
     {
       "id": "github",
@@ -1905,6 +1905,115 @@
             "bead-xlarge"
           ],
           "sourceUrl": "https://bead.run/pricing"
+        }
+      ]
+    },
+    {
+      "id": "blinkvm",
+      "name": "BlinkVM",
+      "website": "https://blinkvm.dev",
+      "pricingUrl": "https://blinkvm.dev/pricing/",
+      "billing": {
+        "rounding": "Billed per second of job execution, with no minimum. Booting and tearing down the VM is not billed.",
+        "freeTier": "One-time $10 credit on the Free plan.",
+        "notes": "Prepaid credit. The rate is the same on Spot and On-Demand machines. Hosted runners accept private and internal repositories only."
+      },
+      "runners": [
+        {
+          "id": "linux-x64-2vcpu",
+          "labels": [
+            "blink"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 2,
+          "usdPerMinute": 0.002,
+          "sourceUrl": "https://blinkvm.dev/pricing/",
+          "lastChecked": "2026-12-16"
+        },
+        {
+          "id": "linux-x64-4vcpu",
+          "labels": [
+            "blink-4vcpu"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 4,
+          "usdPerMinute": 0.004,
+          "sourceUrl": "https://blinkvm.dev/pricing/",
+          "lastChecked": "2026-12-16"
+        },
+        {
+          "id": "linux-x64-8vcpu",
+          "labels": [
+            "blink-8vcpu"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 8,
+          "usdPerMinute": 0.0073,
+          "sourceUrl": "https://blinkvm.dev/pricing/",
+          "lastChecked": "2026-12-16"
+        },
+        {
+          "id": "linux-x64-16vcpu",
+          "labels": [
+            "blink-16vcpu"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 16,
+          "usdPerMinute": 0.014,
+          "sourceUrl": "https://blinkvm.dev/pricing/",
+          "lastChecked": "2026-12-16"
+        },
+        {
+          "id": "linux-arm64-2vcpu",
+          "labels": [
+            "blink-arm64"
+          ],
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 2,
+          "usdPerMinute": 0.0016,
+          "sourceUrl": "https://blinkvm.dev/pricing/",
+          "lastChecked": "2026-12-16"
+        },
+        {
+          "id": "linux-arm64-4vcpu",
+          "labels": [
+            "blink-arm64-4vcpu"
+          ],
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 4,
+          "usdPerMinute": 0.0026,
+          "sourceUrl": "https://blinkvm.dev/pricing/",
+          "lastChecked": "2026-12-16"
+        },
+        {
+          "id": "linux-arm64-8vcpu",
+          "labels": [
+            "blink-arm64-8vcpu"
+          ],
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 8,
+          "usdPerMinute": 0.0046,
+          "sourceUrl": "https://blinkvm.dev/pricing/",
+          "lastChecked": "2026-12-16"
+        },
+        {
+          "id": "linux-arm64-16vcpu",
+          "labels": [
+            "blink-arm64-16vcpu"
+          ],
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 16,
+          "usdPerMinute": 0.0086,
+          "sourceUrl": "https://blinkvm.dev/pricing/",
+          "lastChecked": "2026-12-16"
         }
       ]
     }

@@ -27,6 +27,7 @@ daily by an automated check that opens a pull request when anything changes.
 | [Ubicloud](https://ubicloud.com/docs/about/pricing) | $0.00125 | $0.00125 | 15 |
 | [RunsOn](https://runs-on.com/pricing/) | $0.0007 | — | 9 |
 | [WarpBuild](https://www.warpbuild.com/pricing) | $0.004 | $0.003 | 24 |
+| [bead](https://bead.run/pricing) | $0.003 | — | 4 |
 
 GitHub Actions retired [macOS 13](https://github.blog/changelog/2025-09-19-github-actions-macos-13-runner-image-is-closing-down/) on December 4, 2025 and [macOS 14](https://github.com/actions/runner-images/issues/15226) on November 2, 2026. The catalog lists current labels for those same priced runner sizes.
 

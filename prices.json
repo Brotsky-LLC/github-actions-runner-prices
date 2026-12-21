@@ -2016,6 +2016,70 @@
           "lastChecked": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": "pc-place",
+      "name": "PC Place",
+      "website": "https://pc.place",
+      "pricingUrl": "https://pc.place/guides/github-actions-runners",
+      "billing": {
+        "rounding": "Billed by the minute while the job's virtual machine exists.",
+        "notes": "Each job runs on a fresh Linux VM, registered as a just-in-time runner for one job, and deleted when the job ends. Billed to a PC Place account."
+      },
+      "runners": [
+        {
+          "id": "linux-x64-2gb",
+          "labels": [
+            "pc-place-2gb"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 1,
+          "memoryGb": 2,
+          "usdPerMinute": 0.00013,
+          "sourceUrl": "https://pc.place/guides/github-actions-runners",
+          "lastChecked": "2026-12-19"
+        },
+        {
+          "id": "linux-x64-4gb",
+          "labels": [
+            "pc-place-4gb"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 2,
+          "memoryGb": 4,
+          "usdPerMinute": 0.00027,
+          "sourceUrl": "https://pc.place/guides/github-actions-runners",
+          "lastChecked": "2026-12-19"
+        },
+        {
+          "id": "linux-x64-8gb",
+          "labels": [
+            "pc-place-8gb"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 2,
+          "memoryGb": 8,
+          "usdPerMinute": 0.0005,
+          "sourceUrl": "https://pc.place/guides/github-actions-runners",
+          "lastChecked": "2026-12-19"
+        },
+        {
+          "id": "linux-x64-16gb",
+          "labels": [
+            "pc-place-16gb"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 4,
+          "memoryGb": 16,
+          "usdPerMinute": 0.00097,
+          "sourceUrl": "https://pc.place/guides/github-actions-runners",
+          "lastChecked": "2026-12-19"
+        }
+      ]
     }
   ]
 }

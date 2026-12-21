@@ -29,6 +29,7 @@ daily by an automated check that opens a pull request when anything changes.
 | [WarpBuild](https://www.warpbuild.com/pricing) | $0.004 | $0.003 | 24 |
 | [bead](https://bead.run/pricing) | $0.003 | — | 4 |
 | [BlinkVM](https://blinkvm.dev/pricing/) | $0.002 | $0.0016 | 8 |
+| [PC Place](https://pc.place/guides/github-actions-runners) | $0.00027 | — | 4 |
 
 GitHub Actions retired [macOS 13](https://github.blog/changelog/2025-09-19-github-actions-macos-13-runner-image-is-closing-down/) on December 4, 2025 and [macOS 14](https://github.com/actions/runner-images/issues/15226) on November 2, 2026. The catalog lists current labels for those same priced runner sizes.
 

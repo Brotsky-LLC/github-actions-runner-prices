@@ -25,11 +25,11 @@ daily by an automated check that opens a pull request when anything changes.
 | [Depot](https://depot.dev/pricing) | $0.006 | $0.006 | 20 |
 | [Namespace](https://namespace.so/pricing) | $0.003 | — | 16 |
 | [Ubicloud](https://ubicloud.com/docs/about/pricing) | $0.00125 | $0.00125 | 15 |
-| [RunsOn](https://runs-on.com/pricing/) | $0.0007 | — | 9 |
+| [RunsOn](https://runs-on.com/pricing/) | $0.001 | — | 9 |
 | [WarpBuild](https://www.warpbuild.com/pricing) | $0.004 | $0.003 | 24 |
 | [bead](https://bead.run/pricing) | $0.003 | — | 4 |
 | [BlinkVM](https://blinkvm.dev/pricing/) | $0.002 | $0.0016 | 8 |
-| [PC Place](https://pc.place/guides/github-actions-runners) | $0.00027 | — | 4 |
+| [PC Place](https://pc.place/guides/github-actions-runners) | $0.000267 | — | 4 |
 
 GitHub Actions retired [macOS 13](https://github.blog/changelog/2025-09-19-github-actions-macos-13-runner-image-is-closing-down/) on December 4, 2025 and [macOS 14](https://github.com/actions/runner-images/issues/15226) on November 2, 2026. The catalog lists current labels for those same priced runner sizes.
 
@@ -38,7 +38,9 @@ Its ten rates are retained for historical lookups. Exclude providers with
 `retiredOn` when selecting a currently offered runner.
 
 RunsOn runs in your own AWS account, so its prices are published spot
-examples plus a yearly license. Namespace lists overage rates in
+examples including the EC2 instance, gp3 disk and public IPv4; license and
+control plane costs are separate. BlinkVM bills runner execution per second
+with a 60-second minimum per job, excluding VM boot and teardown. Namespace lists overage rates in
 `usdPerMinute` and in-plan rates in `usdPerMinutePrepaid`. WarpBuild lists
 hosted Ubuntu ARM64 on Apple Silicon separately from standard ARM64 and macOS.
 It also lists the four x86-64 bare-metal xfast shapes separately from standard x86-64.

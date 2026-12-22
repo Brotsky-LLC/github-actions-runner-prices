@@ -29,6 +29,28 @@ for (const api of [{ prices, findRunnerByLabel, getProvider, getRunner, usdPerMi
     }
   }
   assert.equal(api.usdPerMinute({ label: "BLACKSMITH-4VCPU-UBUNTU-2404" }), 0.008);
+  for (const vcpu of [2, 4, 8, 16, 32]) {
+    for (const suffix of ["", "-arm"]) {
+      const runner = api.findRunnerByLabel(`blacksmith-${vcpu}vcpu-ubuntu-2604${suffix}`, "blacksmith").runner;
+      assert.equal(runner.vcpu, vcpu);
+      assert.equal(runner.arch, suffix ? "arm64" : "x64");
+    }
+  }
+  for (const vcpu of [6, 12]) {
+    for (const version of ["latest", "15", "26", "27"]) {
+      assert.equal(api.findRunnerByLabel(`blacksmith-${vcpu}vcpu-macos-${version}`, "blacksmith").runner.vcpu, vcpu);
+    }
+  }
+  for (const version of ["26", "27", "latest"]) {
+    const runner = api.findRunnerByLabel(`depot-macos-${version}`, "depot").runner;
+    assert.equal(runner.vcpu, 8);
+    assert.equal(runner.memoryGb, 20);
+    assert.equal(runner.usdPerMinute, 0.08);
+  }
+  assert.match(api.getProvider("blinkvm").billing.rounding, /60-second minimum/);
+  for (const [size, rate] of [[2, 0.000133], [4, 0.000267], [8, 0.0005], [16, 0.000967]]) {
+    assert.equal(api.usdPerMinute({ label: `pc-place-${size}gb` }), rate);
+  }
   assert.equal(api.usdPerMinute({ providerId: "github", sku: "linux_4_core_arm" }), 0.008);
   assert.equal(api.findRunnerByLabel("depot-ubuntu-24.04-arm-8").provider.id, "depot");
   for (const [label, id, vcpu, memoryGb, rate] of [

@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "providers": [
     {
       "id": "github",
@@ -432,7 +432,8 @@
           "usdPerMinute": 0.004,
           "labels": [
             "blacksmith-2vcpu-ubuntu-2404",
-            "blacksmith-2vcpu-ubuntu-2204"
+            "blacksmith-2vcpu-ubuntu-2204",
+            "blacksmith-2vcpu-ubuntu-2604"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -445,7 +446,8 @@
           "usdPerMinute": 0.008,
           "labels": [
             "blacksmith-4vcpu-ubuntu-2404",
-            "blacksmith-4vcpu-ubuntu-2204"
+            "blacksmith-4vcpu-ubuntu-2204",
+            "blacksmith-4vcpu-ubuntu-2604"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -458,7 +460,8 @@
           "usdPerMinute": 0.016,
           "labels": [
             "blacksmith-8vcpu-ubuntu-2404",
-            "blacksmith-8vcpu-ubuntu-2204"
+            "blacksmith-8vcpu-ubuntu-2204",
+            "blacksmith-8vcpu-ubuntu-2604"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -471,7 +474,8 @@
           "usdPerMinute": 0.032,
           "labels": [
             "blacksmith-16vcpu-ubuntu-2404",
-            "blacksmith-16vcpu-ubuntu-2204"
+            "blacksmith-16vcpu-ubuntu-2204",
+            "blacksmith-16vcpu-ubuntu-2604"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -484,7 +488,8 @@
           "usdPerMinute": 0.064,
           "labels": [
             "blacksmith-32vcpu-ubuntu-2404",
-            "blacksmith-32vcpu-ubuntu-2204"
+            "blacksmith-32vcpu-ubuntu-2204",
+            "blacksmith-32vcpu-ubuntu-2604"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -497,7 +502,8 @@
           "usdPerMinute": 0.0025,
           "labels": [
             "blacksmith-2vcpu-ubuntu-2404-arm",
-            "blacksmith-2vcpu-ubuntu-2204-arm"
+            "blacksmith-2vcpu-ubuntu-2204-arm",
+            "blacksmith-2vcpu-ubuntu-2604-arm"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -510,7 +516,8 @@
           "usdPerMinute": 0.005,
           "labels": [
             "blacksmith-4vcpu-ubuntu-2404-arm",
-            "blacksmith-4vcpu-ubuntu-2204-arm"
+            "blacksmith-4vcpu-ubuntu-2204-arm",
+            "blacksmith-4vcpu-ubuntu-2604-arm"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -523,7 +530,8 @@
           "usdPerMinute": 0.01,
           "labels": [
             "blacksmith-8vcpu-ubuntu-2404-arm",
-            "blacksmith-8vcpu-ubuntu-2204-arm"
+            "blacksmith-8vcpu-ubuntu-2204-arm",
+            "blacksmith-8vcpu-ubuntu-2604-arm"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -536,7 +544,8 @@
           "usdPerMinute": 0.02,
           "labels": [
             "blacksmith-16vcpu-ubuntu-2404-arm",
-            "blacksmith-16vcpu-ubuntu-2204-arm"
+            "blacksmith-16vcpu-ubuntu-2204-arm",
+            "blacksmith-16vcpu-ubuntu-2604-arm"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -549,7 +558,8 @@
           "usdPerMinute": 0.04,
           "labels": [
             "blacksmith-32vcpu-ubuntu-2404-arm",
-            "blacksmith-32vcpu-ubuntu-2204-arm"
+            "blacksmith-32vcpu-ubuntu-2204-arm",
+            "blacksmith-32vcpu-ubuntu-2604-arm"
           ],
           "sourceUrl": "https://www.blacksmith.sh/pricing"
         },
@@ -606,7 +616,13 @@
           "vcpu": 6,
           "usdPerMinute": 0.08,
           "sourceUrl": "https://www.blacksmith.sh/pricing",
-          "notes": "M4."
+          "notes": "M4.",
+          "labels": [
+            "blacksmith-6vcpu-macos-latest",
+            "blacksmith-6vcpu-macos-15",
+            "blacksmith-6vcpu-macos-26",
+            "blacksmith-6vcpu-macos-27"
+          ]
         },
         {
           "lastChecked": "2026-11-27",
@@ -615,7 +631,13 @@
           "arch": "arm64",
           "vcpu": 12,
           "usdPerMinute": 0.16,
-          "sourceUrl": "https://www.blacksmith.sh/pricing"
+          "sourceUrl": "https://www.blacksmith.sh/pricing",
+          "labels": [
+            "blacksmith-12vcpu-macos-latest",
+            "blacksmith-12vcpu-macos-15",
+            "blacksmith-12vcpu-macos-26",
+            "blacksmith-12vcpu-macos-27"
+          ]
         }
       ]
     },
@@ -629,7 +651,7 @@
       },
       "runners": [
         {
-          "lastChecked": "2026-11-27",
+          "lastChecked": "2026-12-22",
           "id": "ubuntu-x64-2vcpu",
           "os": "linux",
           "arch": "x64",
@@ -638,7 +660,8 @@
           "usdPerMinute": 0.006,
           "labels": [
             "depot-ubuntu-24.04",
-            "depot-ubuntu-22.04"
+            "depot-ubuntu-22.04",
+            "depot-ubuntu-latest"
           ],
           "sourceUrl": "https://depot.dev/docs/github-actions/runner-types"
         },
@@ -797,7 +820,7 @@
           "sourceUrl": "https://depot.dev/docs/github-actions/runner-types"
         },
         {
-          "lastChecked": "2026-11-27",
+          "lastChecked": "2026-12-22",
           "id": "windows-x64-2vcpu",
           "os": "windows",
           "arch": "x64",
@@ -806,7 +829,8 @@
           "usdPerMinute": 0.008,
           "labels": [
             "depot-windows-2025",
-            "depot-windows-2022"
+            "depot-windows-2022",
+            "depot-windows-latest"
           ],
           "sourceUrl": "https://depot.dev/docs/github-actions/runner-types"
         },
@@ -881,15 +905,16 @@
           "sourceUrl": "https://depot.dev/docs/github-actions/runner-types"
         },
         {
-          "lastChecked": "2026-11-27",
+          "lastChecked": "2026-12-22",
           "id": "macos-arm64-m4",
           "os": "macos",
           "arch": "arm64",
-          "vcpu": 9,
-          "memoryGb": 17,
+          "vcpu": 8,
+          "memoryGb": 20,
           "usdPerMinute": 0.08,
           "labels": [
             "depot-macos-26",
+            "depot-macos-27",
             "depot-macos-latest"
           ],
           "sourceUrl": "https://depot.dev/docs/github-actions/runner-types",
@@ -1447,7 +1472,7 @@
       "pricingUrl": "https://runs-on.com/pricing/",
       "billing": {
         "model": "self-hosted-in-your-cloud",
-        "notes": "Runs in your own AWS account: you pay AWS for compute plus an annual license (Starter $350/yr under 50k jobs/month, Growth $1,050, Scale $2,100, Sponsorship $4,200; free for non-commercial use). Per-minute prices are RunsOn's published us-east-1 spot examples (7-day average, cheapest zone, including 30 GB gp3) and vary with AWS prices."
+        "notes": "Runs in your own AWS account: you pay AWS for compute plus an annual license (Starter $350/yr under 50k jobs/month, Growth $1,050, Scale $2,100, Sponsorship $4,200; free for non-commercial use). Per-minute prices are RunsOn's published us-east-1 spot examples (7-day average, cheapest zone, including 30 GB gp3 and public IPv4) and vary with AWS prices. License and control plane costs are separate."
       },
       "runners": [
         {
@@ -1914,7 +1939,7 @@
       "website": "https://blinkvm.dev",
       "pricingUrl": "https://blinkvm.dev/pricing/",
       "billing": {
-        "rounding": "Billed per second of job execution, with no minimum. Booting and tearing down the VM is not billed.",
+        "rounding": "Billed per second of job execution, with a 60-second minimum per job. Booting and tearing down the VM is not billed.",
         "freeTier": "One-time $10 credit on the Free plan.",
         "notes": "Prepaid credit. The rate is the same on Spot and On-Demand machines. Hosted runners accept private and internal repositories only."
       },
@@ -1929,7 +1954,7 @@
           "vcpu": 2,
           "usdPerMinute": 0.002,
           "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-16"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-x64-4vcpu",
@@ -1941,7 +1966,7 @@
           "vcpu": 4,
           "usdPerMinute": 0.004,
           "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-16"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-x64-8vcpu",
@@ -1953,7 +1978,7 @@
           "vcpu": 8,
           "usdPerMinute": 0.0073,
           "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-16"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-x64-16vcpu",
@@ -1965,7 +1990,7 @@
           "vcpu": 16,
           "usdPerMinute": 0.014,
           "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-16"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-arm64-2vcpu",
@@ -1977,7 +2002,7 @@
           "vcpu": 2,
           "usdPerMinute": 0.0016,
           "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-16"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-arm64-4vcpu",
@@ -1989,7 +2014,7 @@
           "vcpu": 4,
           "usdPerMinute": 0.0026,
           "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-16"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-arm64-8vcpu",
@@ -2001,7 +2026,7 @@
           "vcpu": 8,
           "usdPerMinute": 0.0046,
           "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-16"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-arm64-16vcpu",
@@ -2013,7 +2038,7 @@
           "vcpu": 16,
           "usdPerMinute": 0.0086,
           "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-16"
+          "lastChecked": "2026-12-22"
         }
       ]
     },
@@ -2036,9 +2061,9 @@
           "arch": "x64",
           "vcpu": 1,
           "memoryGb": 2,
-          "usdPerMinute": 0.00013,
+          "usdPerMinute": 0.000133,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-19"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-x64-4gb",
@@ -2049,9 +2074,9 @@
           "arch": "x64",
           "vcpu": 2,
           "memoryGb": 4,
-          "usdPerMinute": 0.00027,
+          "usdPerMinute": 0.000267,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-19"
+          "lastChecked": "2026-12-22"
         },
         {
           "id": "linux-x64-8gb",
@@ -2075,9 +2100,9 @@
           "arch": "x64",
           "vcpu": 4,
           "memoryGb": 16,
-          "usdPerMinute": 0.00097,
+          "usdPerMinute": 0.000967,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-19"
+          "lastChecked": "2026-12-22"
         }
       ]
     }

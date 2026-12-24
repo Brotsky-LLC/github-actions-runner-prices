@@ -27,7 +27,7 @@ daily by an automated check that opens a pull request when anything changes.
 | [Ubicloud](https://ubicloud.com/docs/about/pricing) | $0.00125 | $0.00125 | 15 |
 | [RunsOn](https://runs-on.com/pricing/) | $0.001 | — | 9 |
 | [WarpBuild](https://www.warpbuild.com/pricing) | $0.004 | $0.003 | 24 |
-| [bead](https://bead.run/pricing) | $0.003 | — | 4 |
+| [bead](https://bead.run/pricing) | $0.001 | — | 4 |
 | [BlinkVM](https://blinkvm.dev/pricing/) | $0.002 | $0.0016 | 8 |
 | [PC Place](https://pc.place/guides/github-actions-runners) | $0.000267 | — | 4 |
 

@@ -47,6 +47,10 @@ for (const api of [{ prices, findRunnerByLabel, getProvider, getRunner, usdPerMi
     assert.equal(runner.memoryGb, 20);
     assert.equal(runner.usdPerMinute, 0.08);
   }
+  for (const [label, rate] of [["bead-small", 0.001], ["bead", 0.002], ["bead-large", 0.004], ["bead-xlarge", 0.008]]) {
+    assert.equal(api.usdPerMinute({ label }), rate);
+  }
+  assert.match(api.getProvider("bead").billing.notes, /\$0\.0005 per vCPU-minute/);
   assert.match(api.getProvider("blinkvm").billing.rounding, /60-second minimum/);
   for (const [size, rate] of [[2, 0.000133], [4, 0.000267], [8, 0.0005], [16, 0.000967]]) {
     assert.equal(api.usdPerMinute({ label: `pc-place-${size}gb` }), rate);

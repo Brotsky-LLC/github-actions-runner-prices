@@ -31,6 +31,8 @@ daily by an automated check that opens a pull request when anything changes.
 | [BlinkVM](https://blinkvm.dev/pricing/) | $0.002 | $0.0016 | 8 |
 | [PC Place](https://pc.place/guides/github-actions-runners) | $0.000267 | — | 4 |
 
+PC Place's just-in-time runner rates are billed per second while the job VM exists. Its provider guide says new GitHub App installations are paused (observed December 26, 2026); these rates do not describe the separately billed persistent self-hosted PCs.
+
 GitHub Actions retired [macOS 13](https://github.blog/changelog/2025-09-19-github-actions-macos-13-runner-image-is-closing-down/) on December 4, 2025 and [macOS 14](https://github.com/actions/runner-images/issues/15226) on November 2, 2026. The catalog lists current labels for those same priced runner sizes.
 
 BuildJet stopped offering GitHub Actions runners on [March 31, 2026](https://buildjet.com/for-github-actions/blog/we-are-shutting-down).

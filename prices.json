@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-26",
   "providers": [
     {
       "id": "github",
@@ -2048,8 +2048,8 @@
       "website": "https://pc.place",
       "pricingUrl": "https://pc.place/guides/github-actions-runners",
       "billing": {
-        "rounding": "Billed by the minute while the job's virtual machine exists.",
-        "notes": "Each job runs on a fresh Linux VM, registered as a just-in-time runner for one job, and deleted when the job ends. Billed to a PC Place account."
+        "rounding": "Billed by the second while the job's virtual machine exists.",
+        "notes": "Each job runs on a fresh Linux VM, registered as a just-in-time runner for one job, and deleted when the job ends. Billed to a PC Place account. New GitHub App installs are paused according to the provider guide observed December 26, 2026; listed rates are retained for applicable existing runners. Persistent self-hosted PCs use a separate billing model."
       },
       "runners": [
         {
@@ -2063,7 +2063,7 @@
           "memoryGb": 2,
           "usdPerMinute": 0.000133,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-22"
+          "lastChecked": "2026-12-26"
         },
         {
           "id": "linux-x64-4gb",
@@ -2076,7 +2076,7 @@
           "memoryGb": 4,
           "usdPerMinute": 0.000267,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-22"
+          "lastChecked": "2026-12-26"
         },
         {
           "id": "linux-x64-8gb",
@@ -2089,7 +2089,7 @@
           "memoryGb": 8,
           "usdPerMinute": 0.0005,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-19"
+          "lastChecked": "2026-12-26"
         },
         {
           "id": "linux-x64-16gb",
@@ -2102,7 +2102,7 @@
           "memoryGb": 16,
           "usdPerMinute": 0.000967,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-22"
+          "lastChecked": "2026-12-26"
         }
       ]
     }

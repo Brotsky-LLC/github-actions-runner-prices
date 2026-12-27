@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-27",
   "providers": [
     {
       "id": "github",
@@ -2103,6 +2103,155 @@
           "usdPerMinute": 0.000967,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
           "lastChecked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "zipline",
+      "name": "Zipline",
+      "website": "https://zipline.fast",
+      "pricingUrl": "https://zipline.fast/pricing",
+      "billing": {
+        "rounding": "Billed per millisecond of job execution, with no minimum. Queued time is not billed.",
+        "freeTier": "12,000 vCPU-minutes per month on any size (6,000 minutes of 2-vCPU runner time).",
+        "notes": "Every size costs $0.001 per vCPU-minute, memory and disk included. Memory is published in GiB."
+      },
+      "runners": [
+        {
+          "id": "linux-x64-2vcpu",
+          "labels": [
+            "zipline",
+            "zipline-2vcpu",
+            "zipline-2vcpu-ubuntu-2404",
+            "zipline-2vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 2,
+          "memoryGb": 8,
+          "usdPerMinute": 0.002,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
+        },
+        {
+          "id": "linux-x64-4vcpu",
+          "labels": [
+            "zipline-4vcpu",
+            "zipline-4vcpu-ubuntu-2404",
+            "zipline-4vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 4,
+          "memoryGb": 16,
+          "usdPerMinute": 0.004,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
+        },
+        {
+          "id": "linux-x64-8vcpu",
+          "labels": [
+            "zipline-8vcpu",
+            "zipline-8vcpu-ubuntu-2404",
+            "zipline-8vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 8,
+          "memoryGb": 32,
+          "usdPerMinute": 0.008,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
+        },
+        {
+          "id": "linux-x64-16vcpu",
+          "labels": [
+            "zipline-16vcpu",
+            "zipline-16vcpu-ubuntu-2404",
+            "zipline-16vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 16,
+          "memoryGb": 64,
+          "usdPerMinute": 0.016,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
+        },
+        {
+          "id": "linux-x64-24vcpu",
+          "labels": [
+            "zipline-24vcpu",
+            "zipline-24vcpu-ubuntu-2404",
+            "zipline-24vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 24,
+          "memoryGb": 96,
+          "usdPerMinute": 0.024,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
+        },
+        {
+          "id": "linux-x64-28vcpu",
+          "labels": [
+            "zipline-28vcpu",
+            "zipline-28vcpu-ubuntu-2404",
+            "zipline-28vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 28,
+          "memoryGb": 112,
+          "usdPerMinute": 0.028,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
+        },
+        {
+          "id": "linux-x64-32vcpu",
+          "labels": [
+            "zipline-32vcpu",
+            "zipline-32vcpu-ubuntu-2404",
+            "zipline-32vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 32,
+          "memoryGb": 128,
+          "usdPerMinute": 0.032,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
+        },
+        {
+          "id": "linux-x64-48vcpu",
+          "labels": [
+            "zipline-48vcpu",
+            "zipline-48vcpu-ubuntu-2404",
+            "zipline-48vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 48,
+          "memoryGb": 192,
+          "usdPerMinute": 0.048,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
+        },
+        {
+          "id": "linux-x64-64vcpu",
+          "labels": [
+            "zipline-64vcpu",
+            "zipline-64vcpu-ubuntu-2404",
+            "zipline-64vcpu-ubuntu-2604"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 64,
+          "memoryGb": 256,
+          "usdPerMinute": 0.064,
+          "sourceUrl": "https://zipline.fast/pricing",
+          "lastChecked": "2026-12-27"
         }
       ]
     }

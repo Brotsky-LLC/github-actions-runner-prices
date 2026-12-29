@@ -1876,56 +1876,56 @@
       "pricingUrl": "https://bead.run/pricing",
       "billing": {
         "rounding": "Billed per second, with no minimum per job.",
-        "notes": "Runner time is $0.0015 per vCPU-minute, with RAM and disk included. Trial credit does not cover runners. Pull request jobs from forks of public repositories do not run on bead."
+        "notes": "Runner time is $0.0005 per vCPU-minute, with RAM and disk included. Trial credit does not cover runners. Pull request jobs from forks of public repositories do not run on bead."
       },
       "runners": [
         {
-          "lastChecked": "2026-12-13",
+          "lastChecked": "2026-12-24",
           "id": "linux-x64-2vcpu",
           "os": "linux",
           "arch": "x64",
           "vcpu": 2,
           "memoryGb": 4,
-          "usdPerMinute": 0.003,
+          "usdPerMinute": 0.001,
           "labels": [
             "bead-small"
           ],
           "sourceUrl": "https://bead.run/pricing"
         },
         {
-          "lastChecked": "2026-12-13",
+          "lastChecked": "2026-12-24",
           "id": "linux-x64-4vcpu",
           "os": "linux",
           "arch": "x64",
           "vcpu": 4,
           "memoryGb": 8,
-          "usdPerMinute": 0.006,
+          "usdPerMinute": 0.002,
           "labels": [
             "bead"
           ],
           "sourceUrl": "https://bead.run/pricing"
         },
         {
-          "lastChecked": "2026-12-13",
+          "lastChecked": "2026-12-24",
           "id": "linux-x64-8vcpu",
           "os": "linux",
           "arch": "x64",
           "vcpu": 8,
           "memoryGb": 16,
-          "usdPerMinute": 0.012,
+          "usdPerMinute": 0.004,
           "labels": [
             "bead-large"
           ],
           "sourceUrl": "https://bead.run/pricing"
         },
         {
-          "lastChecked": "2026-12-13",
+          "lastChecked": "2026-12-24",
           "id": "linux-x64-16vcpu",
           "os": "linux",
           "arch": "x64",
           "vcpu": 16,
           "memoryGb": 32,
-          "usdPerMinute": 0.024,
+          "usdPerMinute": 0.008,
           "labels": [
             "bead-xlarge"
           ],
@@ -2048,8 +2048,8 @@
       "website": "https://pc.place",
       "pricingUrl": "https://pc.place/guides/github-actions-runners",
       "billing": {
-        "rounding": "Billed by the minute while the job's virtual machine exists.",
-        "notes": "Each job runs on a fresh Linux VM, registered as a just-in-time runner for one job, and deleted when the job ends. Billed to a PC Place account."
+        "rounding": "Billed by the second while the job's virtual machine exists.",
+        "notes": "Each job runs on a fresh Linux VM, registered as a just-in-time runner for one job, and deleted when the job ends. Billed to a PC Place account. New GitHub App installs are paused according to the provider guide observed December 26, 2026; listed rates are retained for applicable existing runners. Persistent self-hosted PCs use a separate billing model."
       },
       "runners": [
         {
@@ -2063,7 +2063,7 @@
           "memoryGb": 2,
           "usdPerMinute": 0.000133,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-22"
+          "lastChecked": "2026-12-26"
         },
         {
           "id": "linux-x64-4gb",
@@ -2076,7 +2076,7 @@
           "memoryGb": 4,
           "usdPerMinute": 0.000267,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-22"
+          "lastChecked": "2026-12-26"
         },
         {
           "id": "linux-x64-8gb",
@@ -2089,7 +2089,7 @@
           "memoryGb": 8,
           "usdPerMinute": 0.0005,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-19"
+          "lastChecked": "2026-12-26"
         },
         {
           "id": "linux-x64-16gb",
@@ -2102,7 +2102,7 @@
           "memoryGb": 16,
           "usdPerMinute": 0.000967,
           "sourceUrl": "https://pc.place/guides/github-actions-runners",
-          "lastChecked": "2026-12-22"
+          "lastChecked": "2026-12-26"
         }
       ]
     },

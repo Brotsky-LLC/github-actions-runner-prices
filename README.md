@@ -30,6 +30,7 @@ daily by an automated check that opens a pull request when anything changes.
 | [bead](https://bead.run/pricing) | $0.001 | — | 4 |
 | [BlinkVM](https://blinkvm.dev/pricing/) | $0.002 | $0.0016 | 8 |
 | [PC Place](https://pc.place/guides/github-actions-runners) | $0.000267 | — | 4 |
+| [Zipline](https://zipline.fast/pricing) | $0.002 | — | 9 |
 
 PC Place's just-in-time runner rates are billed per second while the job VM exists. Its provider guide says new GitHub App installations are paused (observed December 26, 2026); these rates do not describe the separately billed persistent self-hosted PCs.
 

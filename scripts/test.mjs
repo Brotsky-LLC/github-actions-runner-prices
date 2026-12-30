@@ -52,6 +52,29 @@ for (const api of [{ prices, findRunnerByLabel, getProvider, getRunner, usdPerMi
   }
   assert.match(api.getProvider("bead").billing.notes, /\$0\.0005 per vCPU-minute/);
   assert.match(api.getProvider("blinkvm").billing.rounding, /60-second minimum/);
+  for (const [cores, x64Rate, arm64Rate] of [
+    [4, 0.0067, 0.0033], [8, 0.0092, 0.0058], [16, 0.0175, 0.0108],
+  ]) {
+    for (const [arch, prefix, rate] of [["x64", "blink", x64Rate], ["arm64", "blink-arm64", arm64Rate]]) {
+      const label = `${prefix}-${cores}vcpu-nvme`;
+      const match = api.findRunnerByLabel(label, "blinkvm");
+      assert.equal(match.runner.id, `linux-${arch}-${cores}vcpu-nvme`);
+      assert.equal(match.runner.arch, arch);
+      assert.equal(match.runner.vcpu, cores);
+      assert.equal(api.usdPerMinute({ label }), rate);
+    }
+  }
+  for (const [cores, rate] of [[2, 0.002], [4, 0.004], [8, 0.0073], [16, 0.014]]) {
+    const label = `blink-${cores}vcpu-kvm`;
+    assert.equal(api.findRunnerByLabel(label, "blinkvm").runner.id, `linux-x64-${cores}vcpu`);
+    assert.equal(api.usdPerMinute({ label }), rate);
+  }
+  for (const cores of [2, 4, 8, 16, 24, 28, 32, 48, 64]) {
+    const canonical = api.findRunnerByLabel(`zipline-${cores}vcpu`, "zipline").runner;
+    const alias = api.findRunnerByLabel(`zipline-${cores}vcpu-ubuntu-2204`, "zipline").runner;
+    assert.equal(alias.id, canonical.id);
+    assert.equal(alias.usdPerMinute, canonical.usdPerMinute);
+  }
   for (const [size, rate] of [[2, 0.000133], [4, 0.000267], [8, 0.0005], [16, 0.000967]]) {
     assert.equal(api.usdPerMinute({ label: `pc-place-${size}gb` }), rate);
   }

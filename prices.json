@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-30",
   "providers": [
     {
       "id": "github",
@@ -1947,50 +1947,58 @@
         {
           "id": "linux-x64-2vcpu",
           "labels": [
-            "blink"
+            "blink",
+            "blink-2vcpu-kvm"
           ],
           "os": "linux",
           "arch": "x64",
           "vcpu": 2,
           "usdPerMinute": 0.002,
-          "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-22"
+          "sourceUrl": "https://blinkvm.dev/docs/runners/labels/",
+          "lastChecked": "2026-12-30",
+          "notes": "The -kvm alias has the same published price and runs on hardware with /dev/kvm; memory may vary by runner variant."
         },
         {
           "id": "linux-x64-4vcpu",
           "labels": [
-            "blink-4vcpu"
+            "blink-4vcpu",
+            "blink-4vcpu-kvm"
           ],
           "os": "linux",
           "arch": "x64",
           "vcpu": 4,
           "usdPerMinute": 0.004,
-          "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-22"
+          "sourceUrl": "https://blinkvm.dev/docs/runners/labels/",
+          "lastChecked": "2026-12-30",
+          "notes": "The -kvm alias has the same published price and runs on hardware with /dev/kvm; memory may vary by runner variant."
         },
         {
           "id": "linux-x64-8vcpu",
           "labels": [
-            "blink-8vcpu"
+            "blink-8vcpu",
+            "blink-8vcpu-kvm"
           ],
           "os": "linux",
           "arch": "x64",
           "vcpu": 8,
           "usdPerMinute": 0.0073,
-          "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-22"
+          "sourceUrl": "https://blinkvm.dev/docs/runners/labels/",
+          "lastChecked": "2026-12-30",
+          "notes": "The -kvm alias has the same published price and runs on hardware with /dev/kvm; memory may vary by runner variant."
         },
         {
           "id": "linux-x64-16vcpu",
           "labels": [
-            "blink-16vcpu"
+            "blink-16vcpu",
+            "blink-16vcpu-kvm"
           ],
           "os": "linux",
           "arch": "x64",
           "vcpu": 16,
           "usdPerMinute": 0.014,
-          "sourceUrl": "https://blinkvm.dev/pricing/",
-          "lastChecked": "2026-12-22"
+          "sourceUrl": "https://blinkvm.dev/docs/runners/labels/",
+          "lastChecked": "2026-12-30",
+          "notes": "The -kvm alias has the same published price and runs on hardware with /dev/kvm; memory may vary by runner variant."
         },
         {
           "id": "linux-arm64-2vcpu",
@@ -2039,6 +2047,84 @@
           "usdPerMinute": 0.0086,
           "sourceUrl": "https://blinkvm.dev/pricing/",
           "lastChecked": "2026-12-22"
+        },
+        {
+          "id": "linux-x64-4vcpu-nvme",
+          "labels": [
+            "blink-4vcpu-nvme"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 4,
+          "usdPerMinute": 0.0067,
+          "sourceUrl": "https://blinkvm.dev/pricing.json",
+          "lastChecked": "2026-12-30",
+          "notes": "Local NVMe storage for workspace and Docker; provider specifies at least 16 GiB RAM."
+        },
+        {
+          "id": "linux-x64-8vcpu-nvme",
+          "labels": [
+            "blink-8vcpu-nvme"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 8,
+          "usdPerMinute": 0.0092,
+          "sourceUrl": "https://blinkvm.dev/pricing.json",
+          "lastChecked": "2026-12-30",
+          "notes": "Local NVMe storage for workspace and Docker; provider specifies at least 16 GiB RAM."
+        },
+        {
+          "id": "linux-x64-16vcpu-nvme",
+          "labels": [
+            "blink-16vcpu-nvme"
+          ],
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 16,
+          "usdPerMinute": 0.0175,
+          "sourceUrl": "https://blinkvm.dev/pricing.json",
+          "lastChecked": "2026-12-30",
+          "notes": "Local NVMe storage for workspace and Docker; provider specifies at least 32 GiB RAM."
+        },
+        {
+          "id": "linux-arm64-4vcpu-nvme",
+          "labels": [
+            "blink-arm64-4vcpu-nvme"
+          ],
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 4,
+          "usdPerMinute": 0.0033,
+          "sourceUrl": "https://blinkvm.dev/pricing.json",
+          "lastChecked": "2026-12-30",
+          "notes": "Local NVMe storage for workspace and Docker; provider specifies at least 16 GiB RAM."
+        },
+        {
+          "id": "linux-arm64-8vcpu-nvme",
+          "labels": [
+            "blink-arm64-8vcpu-nvme"
+          ],
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 8,
+          "usdPerMinute": 0.0058,
+          "sourceUrl": "https://blinkvm.dev/pricing.json",
+          "lastChecked": "2026-12-30",
+          "notes": "Local NVMe storage for workspace and Docker; provider specifies at least 16 GiB RAM."
+        },
+        {
+          "id": "linux-arm64-16vcpu-nvme",
+          "labels": [
+            "blink-arm64-16vcpu-nvme"
+          ],
+          "os": "linux",
+          "arch": "arm64",
+          "vcpu": 16,
+          "usdPerMinute": 0.0108,
+          "sourceUrl": "https://blinkvm.dev/pricing.json",
+          "lastChecked": "2026-12-30",
+          "notes": "Local NVMe storage for workspace and Docker; provider specifies at least 32 GiB RAM."
         }
       ]
     },
@@ -2123,7 +2209,8 @@
             "zipline",
             "zipline-2vcpu",
             "zipline-2vcpu-ubuntu-2404",
-            "zipline-2vcpu-ubuntu-2604"
+            "zipline-2vcpu-ubuntu-2604",
+            "zipline-2vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2131,14 +2218,15 @@
           "memoryGb": 8,
           "usdPerMinute": 0.002,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         },
         {
           "id": "linux-x64-4vcpu",
           "labels": [
             "zipline-4vcpu",
             "zipline-4vcpu-ubuntu-2404",
-            "zipline-4vcpu-ubuntu-2604"
+            "zipline-4vcpu-ubuntu-2604",
+            "zipline-4vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2146,14 +2234,15 @@
           "memoryGb": 16,
           "usdPerMinute": 0.004,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         },
         {
           "id": "linux-x64-8vcpu",
           "labels": [
             "zipline-8vcpu",
             "zipline-8vcpu-ubuntu-2404",
-            "zipline-8vcpu-ubuntu-2604"
+            "zipline-8vcpu-ubuntu-2604",
+            "zipline-8vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2161,14 +2250,15 @@
           "memoryGb": 32,
           "usdPerMinute": 0.008,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         },
         {
           "id": "linux-x64-16vcpu",
           "labels": [
             "zipline-16vcpu",
             "zipline-16vcpu-ubuntu-2404",
-            "zipline-16vcpu-ubuntu-2604"
+            "zipline-16vcpu-ubuntu-2604",
+            "zipline-16vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2176,14 +2266,15 @@
           "memoryGb": 64,
           "usdPerMinute": 0.016,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         },
         {
           "id": "linux-x64-24vcpu",
           "labels": [
             "zipline-24vcpu",
             "zipline-24vcpu-ubuntu-2404",
-            "zipline-24vcpu-ubuntu-2604"
+            "zipline-24vcpu-ubuntu-2604",
+            "zipline-24vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2191,14 +2282,15 @@
           "memoryGb": 96,
           "usdPerMinute": 0.024,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         },
         {
           "id": "linux-x64-28vcpu",
           "labels": [
             "zipline-28vcpu",
             "zipline-28vcpu-ubuntu-2404",
-            "zipline-28vcpu-ubuntu-2604"
+            "zipline-28vcpu-ubuntu-2604",
+            "zipline-28vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2206,14 +2298,15 @@
           "memoryGb": 112,
           "usdPerMinute": 0.028,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         },
         {
           "id": "linux-x64-32vcpu",
           "labels": [
             "zipline-32vcpu",
             "zipline-32vcpu-ubuntu-2404",
-            "zipline-32vcpu-ubuntu-2604"
+            "zipline-32vcpu-ubuntu-2604",
+            "zipline-32vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2221,14 +2314,15 @@
           "memoryGb": 128,
           "usdPerMinute": 0.032,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         },
         {
           "id": "linux-x64-48vcpu",
           "labels": [
             "zipline-48vcpu",
             "zipline-48vcpu-ubuntu-2404",
-            "zipline-48vcpu-ubuntu-2604"
+            "zipline-48vcpu-ubuntu-2604",
+            "zipline-48vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2236,14 +2330,15 @@
           "memoryGb": 192,
           "usdPerMinute": 0.048,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         },
         {
           "id": "linux-x64-64vcpu",
           "labels": [
             "zipline-64vcpu",
             "zipline-64vcpu-ubuntu-2404",
-            "zipline-64vcpu-ubuntu-2604"
+            "zipline-64vcpu-ubuntu-2604",
+            "zipline-64vcpu-ubuntu-2204"
           ],
           "os": "linux",
           "arch": "x64",
@@ -2251,7 +2346,7 @@
           "memoryGb": 256,
           "usdPerMinute": 0.064,
           "sourceUrl": "https://zipline.fast/pricing",
-          "lastChecked": "2026-12-27"
+          "lastChecked": "2026-12-30"
         }
       ]
     }

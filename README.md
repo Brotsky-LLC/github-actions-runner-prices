@@ -28,7 +28,7 @@ daily by an automated check that opens a pull request when anything changes.
 | [RunsOn](https://runs-on.com/pricing/) | $0.001 | — | 9 |
 | [WarpBuild](https://www.warpbuild.com/pricing) | $0.004 | $0.003 | 24 |
 | [bead](https://bead.run/pricing) | $0.001 | — | 4 |
-| [BlinkVM](https://blinkvm.dev/pricing/) | $0.002 | $0.0016 | 8 |
+| [BlinkVM](https://blinkvm.dev/pricing/) | $0.002 | $0.0016 | 14 |
 | [PC Place](https://pc.place/guides/github-actions-runners) | $0.000267 | — | 4 |
 | [Zipline](https://zipline.fast/pricing) | $0.002 | — | 9 |
 
@@ -43,7 +43,10 @@ Its ten rates are retained for historical lookups. Exclude providers with
 RunsOn runs in your own AWS account, so its prices are published spot
 examples including the EC2 instance, gp3 disk and public IPv4; license and
 control plane costs are separate. BlinkVM bills runner execution per second
-with a 60-second minimum per job, excluding VM boot and teardown. Namespace lists overage rates in
+with a 60-second minimum per job, excluding VM boot and teardown. Its six
+local NVMe runners are listed separately from standard runners; x64 KVM aliases
+use the same standard rates. Zipline's documented Ubuntu 22.04 and 26.04
+suffixes resolve to the same priced size. Namespace lists overage rates in
 `usdPerMinute` and in-plan rates in `usdPerMinutePrepaid`. WarpBuild lists
 hosted Ubuntu ARM64 on Apple Silicon separately from standard ARM64 and macOS.
 It also lists the four x86-64 bare-metal xfast shapes separately from standard x86-64.

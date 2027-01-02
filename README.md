@@ -31,6 +31,7 @@ daily by an automated check that opens a pull request when anything changes.
 | [BlinkVM](https://blinkvm.dev/pricing/) | $0.002 | $0.0016 | 14 |
 | [PC Place](https://pc.place/guides/github-actions-runners) | $0.000267 | — | 4 |
 | [Zipline](https://zipline.fast/pricing) | $0.002 | — | 9 |
+| [Vitko Runners](https://runners.vitko.inc/pricing.json) | $0.002 | — | 1 |
 
 PC Place's just-in-time runner rates are billed per second while the job VM exists. Its provider guide says new GitHub App installations are paused (observed December 26, 2026); these rates do not describe the separately billed persistent self-hosted PCs.
 
@@ -46,7 +47,9 @@ control plane costs are separate. BlinkVM bills runner execution per second
 with a 60-second minimum per job, excluding VM boot and teardown. Its six
 local NVMe runners are listed separately from standard runners; x64 KVM aliases
 use the same standard rates. Zipline's documented Ubuntu 22.04 and 26.04
-suffixes resolve to the same priced size. Namespace lists overage rates in
+suffixes resolve to the same priced size. Vitko bills per second with no per-job
+minimum; its standard runner is available only to eligible US and Argentina
+organizations with private repositories. Namespace lists overage rates in
 `usdPerMinute` and in-plan rates in `usdPerMinutePrepaid`. WarpBuild lists
 hosted Ubuntu ARM64 on Apple Silicon separately from standard ARM64 and macOS.
 It also lists the four x86-64 bare-metal xfast shapes separately from standard x86-64.

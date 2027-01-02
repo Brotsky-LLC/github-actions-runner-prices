@@ -111,6 +111,15 @@ for (const api of [{ prices, findRunnerByLabel, getProvider, getRunner, usdPerMi
   assert.equal(byocWindows.arch, "x64");
   assert.equal(byocWindows.tier, "byoc");
   assert.equal(byocWindows.usdPerMinute, 0.002);
+  const vitko = api.findRunnerByLabel("vitko-ubuntu-24.04", "vitko");
+  assert.equal(vitko.provider.id, "vitko");
+  assert.equal(vitko.runner.vcpu, 2);
+  assert.equal(vitko.runner.memoryGb, 8);
+  assert.equal(vitko.runner.arch, "x64");
+  assert.equal(api.usdPerMinute({ label: "vitko-ubuntu-24.04" }), 0.002);
+  assert.equal(api.usdPerMinute({ providerId: "vitko", runnerId: "vitko-ubuntu-24.04" }), 0.002);
+  assert.match(vitko.provider.billing.rounding, /whole second/);
+  assert.match(vitko.provider.billing.notes, /private repositories/);
   assert.equal(api.usdPerMinute({ label: "no-such-runner" }), undefined);
 }
 console.log("All package tests passed.");

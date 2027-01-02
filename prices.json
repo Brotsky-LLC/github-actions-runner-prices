@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "currency": "USD",
   "unit": "minute",
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2027-01-02",
   "providers": [
     {
       "id": "github",
@@ -2347,6 +2347,34 @@
           "usdPerMinute": 0.064,
           "sourceUrl": "https://zipline.fast/pricing",
           "lastChecked": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "vitko",
+      "name": "Vitko Runners",
+      "website": "https://runners.vitko.inc/",
+      "pricingUrl": "https://runners.vitko.inc/pricing.json",
+      "billing": {
+        "model": "Prepaid credits; no plan fee.",
+        "rounding": "Execution is rounded up to each whole second, without a per-job minimum. Queue wait, provider faults and test-split parent wait are unbilled.",
+        "freeTier": "2,000 promotional minutes per eligible organization per month; no rollover. Free tier has four concurrent jobs and a 30-minute job cap.",
+        "notes": "Self-serve since December 15, 2026 (Argentina added December 19). Available to private repositories in eligible US (50 states, excluding DC and territories) and Argentina GitHub organizations; US compute regions only. Personal accounts and public repositories are not supported. Larger runners have no published rate."
+      },
+      "runners": [
+        {
+          "lastChecked": "2027-01-02",
+          "id": "vitko-ubuntu-24.04",
+          "os": "linux",
+          "arch": "x64",
+          "vcpu": 2,
+          "memoryGb": 8,
+          "usdPerMinute": 0.002,
+          "sourceUrl": "https://runners.vitko.inc/pricing.json",
+          "labels": [
+            "vitko-ubuntu-24.04"
+          ],
+          "notes": "Standard Ubuntu 24.04 runner, up to 2 vCPU and 8 GB RAM."
         }
       ]
     }
